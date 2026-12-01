@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0200-number-of-islands) |
 | [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
 | [1514-path-with-maximum-probability](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1514-path-with-maximum-probability) |
+| [1901-find-a-peak-element-ii](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1901-find-a-peak-element-ii) |
 ## Greedy
 |  |
 | ------- |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0367-valid-perfect-square](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0367-valid-perfect-square) |
+| [1901-find-a-peak-element-ii](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1901-find-a-peak-element-ii) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0200-number-of-islands) |
+| [1901-find-a-peak-element-ii](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1901-find-a-peak-element-ii) |
 ## Topological Sort
 |  |
 | ------- |

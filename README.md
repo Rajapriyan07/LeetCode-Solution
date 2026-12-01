@@ -18,10 +18,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0049-group-anagrams) |
 | [0295-find-median-from-data-stream](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0295-find-median-from-data-stream) |
+| [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0295-find-median-from-data-stream) |
+| [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0743-network-delay-time](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0743-network-delay-time) |
 ## Data Stream
 |  |
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0066-plus-one) |
 | [0120-triangle](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0120-triangle) |
+| [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
 ## Greedy
 |  |
 | ------- |
@@ -123,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0049-group-anagrams) |
+| [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
 ## Tree
 |  |
 | ------- |
@@ -135,4 +139,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0543-diameter-of-binary-tree) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->

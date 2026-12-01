@@ -83,16 +83,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0207-course-schedule) |
 | [0543-diameter-of-binary-tree](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0543-diameter-of-binary-tree) |
 | [0743-network-delay-time](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0743-network-delay-time) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0207-course-schedule) |
 | [0743-network-delay-time](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0743-network-delay-time) |
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0207-course-schedule) |
 | [0743-network-delay-time](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1514-path-with-maximum-probability) |
 ## Shortest Path
@@ -171,4 +174,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0200-number-of-islands) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0207-course-schedule) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->

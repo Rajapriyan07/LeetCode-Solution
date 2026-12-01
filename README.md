@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0066-plus-one) |
 | [0120-triangle](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0120-triangle) |
+| [0200-number-of-islands](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0200-number-of-islands) |
 | [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
 ## Greedy
 |  |
@@ -79,11 +80,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0200-number-of-islands) |
 | [0543-diameter-of-binary-tree](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0543-diameter-of-binary-tree) |
 | [0743-network-delay-time](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0743-network-delay-time) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0200-number-of-islands) |
 | [0743-network-delay-time](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0743-network-delay-time) |
 ## Graph Theory
 |  |
@@ -155,4 +158,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0200-number-of-islands) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->

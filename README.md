@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0367-valid-perfect-square) |
+| [1447-simplified-fractions](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1447-simplified-fractions) |
 ## Recursion
 |  |
 | ------- |
@@ -89,4 +90,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0743-network-delay-time) |
+## String
+|  |
+| ------- |
+| [1447-simplified-fractions](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1447-simplified-fractions) |
+## Number Theory
+|  |
+| ------- |
+| [1447-simplified-fractions](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1447-simplified-fractions) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1447-simplified-fractions](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1447-simplified-fractions) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1447-simplified-fractions](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1447-simplified-fractions) |
 <!---LeetCode Topics End-->

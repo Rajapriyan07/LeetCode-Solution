@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0075-sort-colors) |
 | [0295-find-median-from-data-stream](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0295-find-median-from-data-stream) |
 ## Design
 |  |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0075-sort-colors) |
 | [0295-find-median-from-data-stream](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
@@ -52,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0075-sort-colors) |
 | [0120-triangle](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0120-triangle) |
 | [0200-number-of-islands](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0200-number-of-islands) |
 | [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
@@ -191,4 +194,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0207-course-schedule) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->

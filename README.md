@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0200-number-of-islands) |
 | [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
+| [0724-find-pivot-index](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1480-running-sum-of-1d-array) |
 | [1514-path-with-maximum-probability](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1901-find-a-peak-element-ii) |
@@ -217,5 +218,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->

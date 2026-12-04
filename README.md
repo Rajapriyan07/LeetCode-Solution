@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0355-design-twitter](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0355-design-twitter) |
 | [0743-network-delay-time](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1514-path-with-maximum-probability) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Data Stream
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1480-running-sum-of-1d-array) |
 | [1514-path-with-maximum-probability](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1901-find-a-peak-element-ii) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Greedy
 |  |
 | ------- |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0146-lru-cache) |
 | [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0355-design-twitter) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Tree
 |  |
 | ------- |
@@ -223,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0086-partition-list) |
 | [0146-lru-cache](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0146-lru-cache) |
 | [0355-design-twitter](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0355-design-twitter) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -232,8 +236,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0146-lru-cache) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Simulation
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Ordered Set
+|  |
+| ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 <!---LeetCode Topics End-->

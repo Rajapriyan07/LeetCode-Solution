@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0200-number-of-islands) |
 | [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
+| [1480-running-sum-of-1d-array](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1480-running-sum-of-1d-array) |
 | [1514-path-with-maximum-probability](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1901-find-a-peak-element-ii) |
 ## Greedy
@@ -213,4 +214,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0086-partition-list](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0086-partition-list) |
 | [0355-design-twitter](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0355-design-twitter) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->

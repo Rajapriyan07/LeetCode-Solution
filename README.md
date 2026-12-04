@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0071-simplify-path) |
 | [1447-simplified-fractions](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1447-simplified-fractions) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2288-apply-discount-to-prices](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/2288-apply-discount-to-prices) |
 ## Number Theory
 |  |
 | ------- |

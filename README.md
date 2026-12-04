@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0055-jump-game) |
+| [0057-insert-interval](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0066-plus-one) |
 | [0120-triangle](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0120-triangle) |
 | [0200-number-of-islands](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0200-number-of-islands) |

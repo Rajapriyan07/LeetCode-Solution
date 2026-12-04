@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0049-group-anagrams) |
+| [0071-simplify-path](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0071-simplify-path) |
 | [1447-simplified-fractions](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1447-simplified-fractions) |
 ## Number Theory
 |  |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0071-simplify-path) |
 | [0232-implement-queue-using-stacks](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0232-implement-queue-using-stacks) |
 ## Queue
 |  |

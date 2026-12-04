@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0295-find-median-from-data-stream) |
+| [0355-design-twitter](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0355-design-twitter) |
 ## Sorting
 |  |
 | ------- |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
+| [0355-design-twitter](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0355-design-twitter) |
 | [0743-network-delay-time](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1514-path-with-maximum-probability) |
 ## Data Stream
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0049-group-anagrams) |
 | [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
+| [0355-design-twitter](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0355-design-twitter) |
 ## Tree
 |  |
 | ------- |
@@ -207,4 +210,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0086-partition-list](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0086-partition-list) |
+| [0355-design-twitter](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0355-design-twitter) |
 <!---LeetCode Topics End-->

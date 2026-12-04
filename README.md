@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0146-lru-cache) |
 | [0232-implement-queue-using-stacks](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0295-find-median-from-data-stream) |
 | [0355-design-twitter](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0355-design-twitter) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0049-group-anagrams) |
+| [0146-lru-cache](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0146-lru-cache) |
 | [0347-top-k-frequent-elements](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0355-design-twitter) |
 ## Tree
@@ -217,10 +219,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0086-partition-list](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0086-partition-list) |
+| [0146-lru-cache](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0146-lru-cache) |
 | [0355-design-twitter](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0355-design-twitter) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/1480-running-sum-of-1d-array) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Rajapriyan07/LeetCode-Solution/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
